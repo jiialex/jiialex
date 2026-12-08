@@ -1,6 +1,6 @@
 # Hi, I'm Jitu Alemayehu 👋
 
-I'm a Software Engineering student at Jimma University, focused on backend engineering and DevOps. I enjoy building practical applications—from secure APIs and full-stack systems to mobile apps and AI-powered projects—and learning how to deploy and maintain them.
+I'm a Software Engineering student at Jimma University, focused on AI integrated Fullstack web development and DevOps. I enjoy building practical applications—from secure APIs and full-stack systems to mobile apps and AI-powered projects—and learning how to deploy and maintain them.
 
 ## About Me
 
